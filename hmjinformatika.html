@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HMJ Informatika - ITSNU Sriwijaya</title>
+    <meta name="description" content="Website Resmi Himpunan Mahasiswa Jurusan Informatika Institut Teknologi dan Sains Nahdlatul Ulama (ITSNU) Sriwijaya. Ruang karya, berita, artikel, opini, sastra, dan tips teknologi.">
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Google: Plus Jakarta Sans -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    },
+                    colors: {
+                        ocean: {
+                            50: '#f0f9ff',
+                            100: '#e0f2fe',
+                            200: '#bae6fd',
+                            500: '#0ea5e9',
+                            600: '#0284c7',
+                            700: '#0369a1',
+                            800: '#075985',
+                            900: '#0c4a6e',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased">
+
+    <!-- NAVBAR -->
+    <nav class="sticky top-0 z-40 bg-white/90 backdrop-blur-md border-b border-ocean-100 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo & Nama Organisasi -->
+                <div class="flex items-center space-x-3">
+                    <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-ocean-600 to-ocean-800 flex items-center justify-center text-white font-extrabold text-xl shadow-md">
+                        &lt;/&gt;
+                    </div>
+                    <div>
+                        <span class="block font-extrabold text-ocean-900 text-lg leading-tight">HMJ INFORMATIKA</span>
+                        <span class="block text-xs font-semibold text-ocean-600 tracking-wider">ITSNU SRIWIJAYA</span>
+                    </div>
+                </div>
+
+                <!-- Menu Desktop -->
+                <div class="hidden md:flex items-center space-x-8 font-semibold text-sm text-slate-600">
+                    <a href="#beranda" class="hover:text-ocean-600 transition">Beranda</a>
+                    <a href="#tentang" class="hover:text-ocean-600 transition">Tentang Kami</a>
+                    <a href="#publikasi" class="hover:text-ocean-600 transition">Ruang Karya & Publikasi</a>
+                    <a href="#kontak" class="hover:text-ocean-600 transition">Kontak</a>
+                </div>
+
+                <!-- Tombol Admin -->
+                <div class="flex items-center space-x-3">
+                    <button id="btnAdminNav" onclick="bukaModalAdmin()" class="inline-flex items-center gap-2 bg-ocean-700 hover:bg-ocean-800 text-white text-sm font-semibold px-4 py-2.5 rounded-xl shadow-sm transition">
+                        <i data-lucide="lock" class="w-4 h-4"></i>
+                        <span id="labelAdminNav">Login Admin</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section id="beranda" class="relative overflow-hidden bg-gradient-to-b from-ocean-50 via-white to-slate-50 pt-16 pb-20 border-b border-ocean-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-ocean-100 text-ocean-800 text-xs font-bold tracking-wide uppercase mb-6">
+                <span class="w-2 h-2 rounded-full bg-ocean-600 animate-pulse"></span>
+                Portal Resmi Mahasiswa Informatika Palembang
+            </span>
+            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-ocean-950 tracking-tight mb-6 leading-tight">
+                Inovasi Teknologi, Literasi, & <br class="hidden sm:inline">
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-ocean-600 to-cyan-500">Kreativitas Mahasiswa</span>
+            </h1>
+            <p class="max-w-2xl mx-auto text-base sm:text-lg text-slate-600 mb-10 leading-relaxed">
+                Wadah aspirasi, pengembangan riset teknologi informasi, serta ruang publikasi karya tulis ilmiah maupun sastra mahasiswa Jurusan Informatika Institut Teknologi dan Sains Nahdlatul Ulama Sriwijaya.
+            </p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <a href="#publikasi" class="bg-ocean-700 hover:bg-ocean-800 text-white font-bold px-7 py-3.5 rounded-xl shadow-lg shadow-ocean-600/20 transition flex items-center gap-2">
+                    <i data-lucide="book-open" class="w-5 h-5"></i>
+                    Baca Publikasi Terbaru
+                </a>
+                <a href="#tentang" class="bg-white hover:bg-ocean-50 text-ocean-800 border border-ocean-200 font-bold px-7 py-3.5 rounded-xl transition">
+                    Profil Himpunan
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- TENTANG KAMI -->
+    <section id="tentang" class="py-16 bg-white border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="p-6 rounded-2xl bg-ocean-50/70 border border-ocean-100">
+                    <div class="w-12 h-12 rounded-xl bg-ocean-600 text-white flex items-center justify-center mb-4">
+                        <i data-lucide="cpu" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-ocean-950 mb-2">Riset & Teknologi</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">Mendorong mahasiswa Informatika ITSNU Sriwijaya untuk aktif berinovasi di bidang pemrograman, kecerdasan buatan, dan rekayasa perangkat lunak.</p>
+                </div>
+                <div class="p-6 rounded-2xl bg-ocean-50/70 border border-ocean-100">
+                    <div class="w-12 h-12 rounded-xl bg-ocean-600 text-white flex items-center justify-center mb-4">
+                        <i data-lucide="pen-tool" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-ocean-950 mb-2">Ruang Literasi & Karya</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">Menyediakan kanal publikasi terbuka untuk Press Release kegiatan, Artikel ilmiah populer, Opini kritis, hingga karya sastra Cerpen dan Puisi.</p>
+                </div>
+                <div class="p-6 rounded-2xl bg-ocean-50/70 border border-ocean-100">
+                    <div class="w-12 h-12 rounded-xl bg-ocean-600 text-white flex items-center justify-center mb-4">
+                        <i data-lucide="users" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-ocean-950 mb-2">Sinergi & Kolaborasi</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">Membangun solidaritas antar angkatan mahasiswa Informatika dengan berlandaskan nilai keislaman Ahlussunnah wal Jama'ah an-Nahdliyah.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- RUANG PUBLIKASI & KARYA (7 KATEGORI) -->
+    <section id="publikasi" class="py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-4">
+                <div>
+                    <span class="text-ocean-600 font-bold text-sm uppercase tracking-wider">Portal Media Kominfo</span>
+                    <h2 class="text-3xl font-extrabold text-ocean-950 mt-1">Ruang Karya & Publikasi</h2>
+                </div>
+                <!-- Pencarian -->
+                <div class="relative w-full md:w-72">
+                    <input type="text" id="inputCari" onkeyup="renderArtikel()" placeholder="Cari judul atau penulis..." class="w-full pl-10 pr-4 py-2.5 rounded-xl border border-slate-200 bg-white text-sm focus:outline-none focus:border-ocean-500">
+                    <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3.5 top-3"></i>
+                </div>
+            </div>
+
+            <!-- FILTER KATEGORI -->
+            <div id="filterContainer" class="flex flex-wrap gap-2 mb-10">
+                <button onclick="setKategori('Semua')" class="kat-btn active px-4 py-2 rounded-full text-sm font-semibold bg-ocean-700 text-white transition">Semua</button>
+                <button onclick="setKategori('Release')" class="kat-btn px-4 py-2 rounded-full text-sm font-semibold bg-white text-slate-600 border border-slate-200 hover:border-ocean-400 transition">Release</button>
+                <button onclick="setKategori('Artikel')" class="kat-btn px-4 py-2 rounded-full text-sm font-semibold bg-white text-slate-600 border border-slate-200 hover:border-ocean-400 transition">Artikel</button>
+                <button onclick="setKategori('Opini')" class="kat-btn px-4 py-2 rounded-full text-sm font-semibold bg-white text-slate-600 border border-slate-200 hover:border-ocean-400 transition">Opini</button>
+                <button onclick="setKategori('Feature')" class="kat-btn px-4 py-2 rounded-full text-sm font-semibold bg-white text-slate-600 border border-slate-200 hover:border-ocean-400 transition">Feature</button>
+                <button onclick="setKategori('Cerpen')" class="kat-btn px-4 py-2 rounded-full text-sm font-semibold bg-white text-slate-600 border border-slate-200 hover:border-ocean-400 transition">Cerpen</button>
+                <button onclick="setKategori('Puisi')" class="kat-btn px-4 py-2 rounded-full text-sm font-semibold bg-white text-slate-600 border border-slate-200 hover:border-ocean-400 transition">Puisi</button>
+                <button onclick="setKategori('Tips & Trik')" class="kat-btn px-4 py-2 rounded-full text-sm font-semibold bg-white text-slate-600 border border-slate-200 hover:border-ocean-400 transition">Tips & Trik</button>
+            </div>
+
+            <!-- GRID ARTIKEL -->
+            <div id="gridArtikel" class="grid md:grid-cols-2 lg:grid-cols-3 gap-7">
+                <!-- Konten diisi otomatis lewat JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer id="kontak" class="bg-ocean-950 text-ocean-100 py-14">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-3 gap-10">
+            <div>
+                <h3 class="text-white font-extrabold text-xl mb-3">HMJ Informatika</h3>
+                <p class="text-sm text-ocean-200 leading-relaxed">
+                    Himpunan Mahasiswa Jurusan Informatika<br>
+                    Institut Teknologi dan Sains Nahdlatul Ulama (ITSNU) Sriwijaya<br>
+                    Palembang, Sumatera Selatan.
+                </p>
+            </div>
+            <div>
+                <h4 class="text-white font-bold mb-3">Kanal Publikasi</h4>
+                <ul class="space-y-2 text-sm text-ocean-200">
+                    <li>Press Release & Berita Kampus</li>
+                    <li>Artikel Ilmiah & Opini Mahasiswa</li>
+                    <li>Feature, Cerpen & Puisi</li>
+                    <li>Tips & Trik Pemrograman</li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-white font-bold mb-3">Divisi Kominfo</h4>
+                <p class="text-sm text-ocean-200 mb-4">Punya karya tulis atau informasi kegiatan yang ingin dipublikasikan? Hubungi tim redaksi Kominfo HMJ Informatika.</p>
+                <p class="text-xs text-ocean-300">&copy; 2026 HMJ Informatika ITSNU Sriwijaya. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- MODAL BACA ARTIKEL LENGKAP -->
+    <div id="modalBaca" class="fixed inset-0 z-50 hidden bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white rounded-2xl max-w-3xl w-full max-h-[90vh] overflow-y-auto shadow-2xl p-6 sm:p-10 relative">
+            <button onclick="tutupModalBaca()" class="absolute top-5 right-5 p-2 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-600">
+                <i data-lucide="x" class="w-5 h-5"></i>
+            </button>
+            <span id="bacaKategori" class="inline-block px-3 py-1 rounded-full bg-ocean-100 text-ocean-800 text-xs font-bold mb-3"></span>
+            <h2 id="bacaJudul" class="text-2xl sm:text-3xl font-extrabold text-ocean-950 mb-3"></h2>
+            <div class="flex items-center gap-4 text-xs text-slate-500 pb-6 mb-6 border-b border-slate-100">
+                <span id="bacaPenulis" class="font-semibold text-ocean-700"></span>
+                <span>•</span>
+                <span id="bacaTanggal"></span>
+            </div>
+            <div id="bacaIsi" class="prose max-w-none text-slate-700 leading-relaxed whitespace-pre-line text-base"></div>
+        </div>
+    </div>
+
+    <!-- MODAL LOGIN & DASHBOARD ADMIN -->
+    <div id="modalAdmin" class="fixed inset-0 z-50 hidden bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white rounded-2xl max-w-4xl w-full max-h-[92vh] overflow-y-auto shadow-2xl p-6 sm:p-8 relative">
+            <button onclick="tutupModalAdmin()" class="absolute top-5 right-5 p-2 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-600">
+                <i data-lucide="x" class="w-5 h-5"></i>
+            </button>
+
+            <!-- FORM LOGIN ADMIN -->
+            <div id="viewLogin" class="max-w-md mx-auto py-6">
+                <div class="text-center mb-6">
+                    <div class="w-12 h-12 rounded-xl bg-ocean-100 text-ocean-700 flex items-center justify-center mx-auto mb-3">
+                        <i data-lucide="shield-check" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="text-2xl font-extrabold text-ocean-950">Login Administrator</h3>
+                    <p class="text-sm text-slate-500 mt-1">Khusus Pengurus Kominfo HMJ Informatika</p>
+                </div>
+                <form onsubmit="prosesLogin(event)" class="space-y-4">
+                    <div>
+                        <label class="block text-sm font-semibold text-slate-700 mb-1">Username Admin</label>
+                        <input type="text" id="adminUser" required placeholder="Masukkan username" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:outline-none focus:border-ocean-600">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-semibold text-slate-700 mb-1">Password</label>
+                        <input type="password" id="adminPass" required placeholder="Masukkan password" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:outline-none focus:border-ocean-600">
+                    </div>
+                    <p id="loginError" class="text-xs text-red-600 font-semibold hidden">Username atau password salah!</p>
+                    <button type="submit" class="w-full bg-ocean-700 hover:bg-ocean-800 text-white font-bold py-3 rounded-xl transition">
+                        Masuk ke Dashboard
+                    </button>
+                </form>
+            </div>
+
+            <!-- DASHBOARD ADMIN (TULIS, EDIT, HAPUS) -->
+            <div id="viewDashboard" class="hidden">
+                <div class="flex flex-wrap justify-between items-center pb-4 mb-6 border-b border-slate-200 gap-3">
+                    <div>
+                        <h3 class="text-xl font-extrabold text-ocean-950">Dashboard Redaksi Kominfo</h3>
+                        <p class="text-xs text-slate-500">Kelola publikasi Release, Artikel, Opini, Feature, Cerpen, Puisi, dan Tips & Trik.</p>
+                    </div>
+                    <button onclick="logoutAdmin()" class="text-xs font-bold text-red-600 hover:bg-red-50 px-3 py-2 rounded-lg border border-red-200">
+                        Keluar (Logout)
+                    </button>
+                </div>
+
+                <!-- Form Tambah / Edit Tulisan -->
+                <form onsubmit="simpanTulisan(event)" class="bg-ocean-50/60 p-5 rounded-2xl border border-ocean-100 mb-8 space-y-4">
+                    <h4 id="formTitle" class="font-bold text-ocean-900">Tulis Publikasi Baru</h4>
+                    <input type="hidden" id="editId">
+                    <div class="grid sm:grid-cols-3 gap-4">
+                        <div class="sm:col-span-2">
+                            <label class="block text-xs font-bold text-slate-700 mb-1">Judul Tulisan</label>
+                            <input type="text" id="inputJudul" required placeholder="Contoh: Press Release Pelantikan Pengurus HMJ..." class="w-full px-3.5 py-2 rounded-xl border border-slate-300 bg-white text-sm">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-slate-700 mb-1">Kategori</label>
+                            <select id="inputKategori" class="w-full px-3.5 py-2 rounded-xl border border-slate-300 bg-white text-sm">
+                                <option value="Release">Release</option>
+                                <option value="Artikel">Artikel</option>
+                                <option value="Opini">Opini</option>
+                                <option value="Feature">Feature</option>
+                                <option value="Cerpen">Cerpen</option>
+                                <option value="Puisi">Puisi</option>
+                                <option value="Tips & Trik">Tips & Trik</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 mb-1">Nama Penulis / Divisi</label>
+                        <input type="text" id="inputPenulis" required placeholder="Contoh: Annisa Shalsabilla (Ketua Kominfo)" class="w-full px-3.5 py-2 rounded-xl border border-slate-300 bg-white text-sm">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 mb-1">Isi Tulisan</label>
+                        <textarea id="inputIsi" rows="5" required placeholder="Tulis isi artikel, cerpen, puisi, atau press release di sini..." class="w-full px-3.5 py-2 rounded-xl border border-slate-300 bg-white text-sm"></textarea>
+                    </div>
+                    <div class="flex gap-2">
+                        <button type="submit" class="bg-ocean-700 hover:bg-ocean-800 text-white text-sm font-bold px-5 py-2.5 rounded-xl transition">
+                            Publikasikan Tulisan
+                        </button>
+                        <button type="button" id="btnBatalEdit" onclick="resetForm()" class="hidden bg-slate-200 hover:bg-slate-300 text-slate-700 text-sm font-bold px-4 py-2.5 rounded-xl">
+                            Batal Edit
+                        </button>
+                    </div>
+                </form>
+
+                <!-- Daftar Tulisan untuk Diedit/Dihapus -->
+                <h4 class="font-bold text-slate-800 mb-3 text-sm">Daftar Publikasi Terbit</h4>
+                <div id="listAdminArtikel" class="space-y-2.5"></div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Akun Login Default (Silakan ganti sebelum di-hosting!)
+        const ADMIN_USER = "kominfo";
+        const ADMIN_PASS = "itsnu2026";
+
+        // Data Awal Contoh Publikasi (Semua 7 Kategori Tersedia)
+        const dataAwal = [
+            {
+                id: 1,
+                judul: "Press Release: Pelantikan & Rapat Kerja HMJ Informatika ITSNU Sriwijaya",
+                kategori: "Release",
+                penulis: "Divisi Kominfo HMJ Informatika",
+                tanggal: "06 Desember 2026",
+                isi: "PALEMBANG — Himpunan Mahasiswa Jurusan (HMJ) Informatika Institut Teknologi dan Sains Nahdlatul Ulama (ITSNU) Sriwijaya resmi memulai kepengurusan baru dengan semangat kolaborasi digital.\n\nMelalui Divisi Komunikasi dan Informasi (Kominfo), HMJ Informatika meluncurkan portal resmi sebagai pusat informasi akademik, rilis kegiatan, serta wadah ekspresi literasi seluruh mahasiswa Informatika."
+            },
+            {
+                id: 2,
+                judul: "Tips & Trik Belajar Algoritma Pemrograman Dasar untuk Mahasiswa Baru",
+                kategori: "Tips & Trik",
+                penulis: "Tim Akademik & Kominfo",
+                tanggal: "05 Desember 2026",
+                isi: "Mempelajari logika pemrograman dan bahasa C di semester awal sering kali terasa menantang. Berikut 4 langkah efektif agar cepat paham:\n\n1. Pahami alur flowchart sebelum menulis kode.\n2. Biasakan latihan membuat program kecil setiap hari di VS Code.\n3. Jangan takut melihat pesan error—justru di sanalah proses debugging melatih logika kita.\n4. Diskusi bareng teman seangkatan di himpunan."
+            },
+            {
+                id: 3,
+                judul: "Secangkir Kopi dan Baris Kode di Malam Minggu",
+                kategori: "Cerpen",
+                penulis: "Mahasiswa Informatika",
+                tanggal: "04 Desember 2026",
+                isi: "Layar laptop berpendar biru lembut di sudut kamar kos kawasan KM 5 Palembang. Di luar, rintik hujan baru saja reda menyisakan aroma tanah basah.\n\nRaka menatap kursor yang berkedip di baris ke-42. Titik koma yang hilang sejak satu jam lalu akhirnya ditemukan. Senyumnya mengembang—ternyata kebahagiaan anak Informatika sesederhana tulisan 'Compile Success' tanpa peringatan."
+            },
+            {
+                id: 4,
+                judul: "Sajak Algoritma Rindu",
+                kategori: "Puisi",
+                penulis: "Redaksi Sastra HMJ",
+                tanggal: "03 Desember 2026",
+                isi: "Di antara deret biner nol dan satu,\nAda doa yang tak pernah terenkripsi waktu.\nSeperti perulangan tanpa batas henti,\nMengalir tenang di tepian Sungai Musi.\n\nKita merangkai mimpi di ruang kuliah,\nMenenun ilmu dengan langkah yang tabah."
+            }
+        ];
+
+        let daftarArtikel = JSON.parse(localStorage.getItem('hmj_itsnu_posts')) || dataAwal;
+        let kategoriAktif = 'Semua';
+        let isLoggedIn = sessionStorage.getItem('hmj_admin_login') === 'true';
+
+        function simpanKeStorage() {
+            localStorage.setItem('hmj_itsnu_posts', JSON.stringify(daftarArtikel));
+        }
+
+        function setKategori(kat) {
+            kategoriAktif = kat;
+            document.querySelectorAll('.kat-btn').forEach(btn => {
+                if (btn.innerText === kat) {
+                    btn.className = "kat-btn active px-4 py-2 rounded-full text-sm font-semibold bg-ocean-700 text-white transition";
+                } else {
+                    btn.className = "kat-btn px-4 py-2 rounded-full text-sm font-semibold bg-white text-slate-600 border border-slate-200 hover:border-ocean-400 transition";
+                }
+            });
+            renderArtikel();
+        }
+
+        function renderArtikel() {
+            const grid = document.getElementById('gridArtikel');
+            const keyword = document.getElementById('inputCari').value.toLowerCase();
+            grid.innerHTML = '';
+
+            const hasil = daftarArtikel.filter(item => {
+                const cocokKat = kategoriAktif === 'Semua' || item.kategori === kategoriAktif;
+                const cocokCari = item.judul.toLowerCase().includes(keyword) || item.penulis.toLowerCase().includes(keyword);
+                return cocokKat && cocokCari;
+            });
+
+            if (hasil.length === 0) {
+                grid.innerHTML = `<div class="col-span-full text-center py-12 text-slate-400">Belum ada tulisan pada kategori atau pencarian ini.</div>`;
+                return;
+            }
+
+            hasil.forEach(item => {
+                const card = `
+                    <article class="bg-white rounded-2xl border border-slate-200/80 p-6 shadow-sm hover:shadow-md hover:border-ocean-300 transition flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between gap-2 mb-3">
+                                <span class="px-3 py-1 rounded-full bg-ocean-50 text-ocean-700 text-xs font-bold border border-ocean-100">${item.kategori}</span>
+                                <span class="text-xs text-slate-400">${item.tanggal}</span>
+                            </div>
+                            <h3 class="text-lg font-bold text-ocean-950 mb-2 line-clamp-2 hover:text-ocean-600 cursor-pointer" onclick="bukaArtikel(${item.id})">${item.judul}</h3>
+                            <p class="text-sm text-slate-600 line-clamp-3 mb-4 leading-relaxed">${item.isi}</p>
+                        </div>
+                        <div class="pt-4 border-t border-slate-100 flex items-center justify-between">
+                            <span class="text-xs font-semibold text-slate-500">${item.penulis}</span>
+                            <button onclick="bukaArtikel(${item.id})" class="text-xs font-bold text-ocean-700 hover:text-ocean-900 flex items-center gap-1">
+                                Baca selengkapnya &rarr;
+                            </button>
+                        </div>
+                    </article>
+                `;
+                grid.innerHTML += card;
+            });
+        }
+
+        function bukaArtikel(id) {
+            const item = daftarArtikel.find(p => p.id === id);
+            if (!item) return;
+            document.getElementById('bacaKategori').innerText = item.kategori;
+            document.getElementById('bacaJudul').innerText = item.judul;
+            document.getElementById('bacaPenulis').innerText = "Oleh: " + item.penulis;
+            document.getElementById('bacaTanggal').innerText = item.tanggal;
+            document.getElementById('bacaIsi').innerText = item.isi;
+            document.getElementById('modalBaca').classList.remove('hidden');
+        }
+
+        function tutupModalBaca() {
+            document.getElementById('modalBaca').classList.add('hidden');
+        }
+
+        // FUNGSI ADMIN
+        function bukaModalAdmin() {
+            document.getElementById('modalAdmin').classList.remove('hidden');
+            cekStatusLogin();
+        }
+
+        function tutupModalAdmin() {
+            document.getElementById('modalAdmin').classList.add('hidden');
+        }
+
+        function cekStatusLogin() {
+            if (isLoggedIn) {
+                document.getElementById('viewLogin').classList.add('hidden');
+                document.getElementById('viewDashboard').classList.remove('hidden');
+                document.getElementById('labelAdminNav').innerText = "Dashboard Admin";
+                renderAdminList();
+            } else {
+                document.getElementById('viewLogin').classList.remove('hidden');
+                document.getElementById('viewDashboard').classList.add('hidden');
+                document.getElementById('labelAdminNav').innerText = "Login Admin";
+            }
+        }
+
+        function prosesLogin(e) {
+            e.preventDefault();
+            const u = document.getElementById('adminUser').value;
+            const p = document.getElementById('adminPass').value;
+            if (u === ADMIN_USER && p === ADMIN_PASS) {
+                isLoggedIn = true;
+                sessionStorage.setItem('hmj_admin_login', 'true');
+                document.getElementById('loginError').classList.add('hidden');
+                cekStatusLogin();
+            } else {
+                document.getElementById('loginError').classList.remove('hidden');
+            }
+        }
+
+        function logoutAdmin() {
+            isLoggedIn = false;
+            sessionStorage.removeItem('hmj_admin_login');
+            cekStatusLogin();
+        }
+
+        function simpanTulisan(e) {
+            e.preventDefault();
+            const editId = document.getElementById('editId').value;
+            const judul = document.getElementById('inputJudul').value;
+            const kategori = document.getElementById('inputKategori').value;
+            const penulis = document.getElementById('inputPenulis').value;
+            const isi = document.getElementById('inputIsi').value;
+            const tglSekarang = new Date().toLocaleDateString('id-ID', { day: '2-digit', month: 'long', year: 'numeric' });
+
+            if (editId) {
+                const index = daftarArtikel.findIndex(p => p.id == editId);
+                if (index !== -1) {
+                    daftarArtikel[index] = { ...daftarArtikel[index], judul, kategori, penulis, isi };
+                }
+            } else {
+                const baru = {
+                    id: Date.now(),
+                    judul,
+                    kategori,
+                    penulis,
+                    tanggal: tglSekarang,
+                    isi
+                };
+                daftarArtikel.unshift(baru);
+            }
+
+            simpanKeStorage();
+            resetForm();
+            renderArtikel();
+            renderAdminList();
+        }
+
+        function editTulisan(id) {
+            const item = daftarArtikel.find(p => p.id === id);
+            if (!item) return;
+            document.getElementById('editId').value = item.id;
+            document.getElementById('inputJudul').value = item.judul;
+            document.getElementById('inputKategori').value = item.kategori;
+            document.getElementById('inputPenulis').value = item.penulis;
+            document.getElementById('inputIsi').value = item.isi;
+            document.getElementById('formTitle').innerText = "Edit Publikasi";
+            document.getElementById('btnBatalEdit').classList.remove('hidden');
+        }
+
+        function hapusTulisan(id) {
+            if (confirm("Yakin ingin menghapus tulisan ini?")) {
+                daftarArtikel = daftarArtikel.filter(p => p.id !== id);
+                simpanKeStorage();
+                renderArtikel();
+                renderAdminList();
+            }
+        }
+
+        function resetForm() {
+            document.getElementById('editId').value = '';
+            document.getElementById('inputJudul').value = '';
+            document.getElementById('inputPenulis').value = '';
+            document.getElementById('inputIsi').value = '';
+            document.getElementById('formTitle').innerText = "Tulis Publikasi Baru";
+            document.getElementById('btnBatalEdit').classList.add('hidden');
+        }
+
+        function renderAdminList() {
+            const list = document.getElementById('listAdminArtikel');
+            list.innerHTML = '';
+            daftarArtikel.forEach(item => {
+                list.innerHTML += `
+                    <div class="flex items-center justify-between p-3 bg-slate-50 rounded-xl border border-slate-200 gap-3">
+                        <div class="min-w-0">
+                            <span class="text-[11px] font-bold text-ocean-700 bg-ocean-100 px-2 py-0.5 rounded">${item.kategori}</span>
+                            <p class="text-sm font-bold text-slate-800 truncate mt-1">${item.judul}</p>
+                        </div>
+                        <div class="flex gap-2 shrink-0">
+                            <button onclick="editTulisan(${item.id})" class="px-3 py-1.5 text-xs font-bold bg-amber-100 text-amber-800 rounded-lg hover:bg-amber-200">Edit</button>
+                            <button onclick="hapusTulisan(${item.id})" class="px-3 py-1.5 text-xs font-bold bg-red-100 text-red-700 rounded-lg hover:bg-red-200">Hapus</button>
+                        </div>
+                    </div>
+                `;
+            });
+        }
+
+        // Inisialisasi awal
+        lucide.createIcons();
+        cekStatusLogin();
+        renderArtikel();
+    </script>
+</body>
+</html>
